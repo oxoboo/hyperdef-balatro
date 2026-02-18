@@ -1,2 +1,3 @@
 # hyperdef-balatro
-I have moved this project to GitLab! https://gitlab.com/oxoboo/hyperdef
+This project is on Codeberg 
+https://codeberg.org/oxoboo/hyperdef
